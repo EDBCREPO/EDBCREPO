@@ -52,6 +52,7 @@ A "from-scratch" Image Processing and Machine Learning library for the ESP32 and
 | **[Duck Hunt VR](https://edbcrepo.itch.io/duck-hunt-vr)** | High-performance WASM port featuring AR marker tracking and low-latency orientation. |
 | **[Raylib Gemini Chat](https://github.com/EDBCREPO/raylib-gemini-chat)** | Real-time LLM integration within a native C++ rendering engine. |
 | **[SpaceSus.io](https://ungine-dev.github.io/SpaceSus.io/)** | Fullstack P2P multiplayer game built on Nodepp, WebRTC, and Raylib. |
+| **[Ungine](https://github.com/Ungine-Dev/nodepp-ungine)** | Open-source game engine designed to simplify game development across 2D, 3D, and Virtual Reality platforms. |
 
 ---
 
